@@ -1,7 +1,7 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    addressable (2.8.8)
+    addressable (2.9.0)
       public_suffix (>= 2.0.2, < 8.0)
     bigdecimal (4.0.1)
     colorize (1.1.0)
@@ -21,7 +21,7 @@ GEM
     logger (1.7.0)
     net-http (0.9.1)
       uri (>= 0.11.1)
-    public_suffix (7.0.0)
+    public_suffix (7.0.5)
     qualspec (0.1.0)
       faraday (~> 2.0)
     rexml (3.4.4)
